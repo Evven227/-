@@ -35,4 +35,4 @@
 | 医生 | `dentist_zhou`、`dentist_wu`、`dentist_zheng`、`dentist_liu`、`dentist_sun`、`dentist_lin`、`dentist_xu`、`dentist_huang`、`dentist_qiu`、`dentist_feng` |
 | 患者 | `patient_lin`、`patient_chen` |
 
-完整登录信息（含线上系统二维码、小程序二维码）见 `登录.docx`。
+完整登录信息（含线上系统二维码、小程序二维码）见 `网址，密码.docx`。
